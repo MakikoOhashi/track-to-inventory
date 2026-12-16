@@ -1,7 +1,7 @@
 import { Outlet, useLoaderData, useLocation, useRouteError, data as json } from "react-router";
 import { boundary } from "@shopify/shopify-app-react-router/server";
 import { AppProvider as ShopifyAppProvider } from "@shopify/shopify-app-react-router/react";
-import { AppProvider as PolarisAppProvider } from "@shopify/polaris";
+import { AppProvider as PolarisAppProvider, Banner, Box } from "@shopify/polaris";
 import polarisStyles from "@shopify/polaris/build/esm/styles.css?url";
 import polarisTranslations from "@shopify/polaris/locales/en.json";
 import { i18n as i18nServer } from "../utils/i18n.server";
@@ -131,6 +131,21 @@ export default function App() {
       <PolarisAppProvider i18n={polarisTranslations}>
         <ShopifyAppProvider embedded apiKey={apiKey}>
           {navReady ? navigation : null}
+          <Box padding="400">
+            <Banner tone="warning" title="Planned data platform renewal on January 31, 2027 / 2027年1月31日にデータ基盤を刷新します">
+              <p>
+                On January 31, 2027, we will renew this app's data platform, including its database.
+                After the renewal, data will be held by each user through a Notion integration.
+                Information currently stored in this app will be deleted on that date.
+                If you would like to export your data, please contact us via the Contact page.
+              </p>
+              <p>
+                2027年1月31日をもって、DB基盤を含め全体を改変する予定です。
+                改変後はNotion連携により、データは各ユーザーが持つ形になります。
+                現在このアプリに置いている情報は同日をもって消えますので、データの持ち出しなどお問い合わせはContactからご連絡ください。
+              </p>
+            </Banner>
+          </Box>
           <Outlet />
         </ShopifyAppProvider>
       </PolarisAppProvider>
