@@ -132,15 +132,15 @@ export default function App() {
         <ShopifyAppProvider embedded apiKey={apiKey}>
           {navReady ? navigation : null}
           <Box padding="400">
-            <Banner tone="warning" title="Planned data platform renewal on January 31, 2027 / 2027年1月31日にデータ基盤を刷新します">
+            <Banner tone="warning" title="Planned data platform renewal on December 31, 2026 / 2026年12月31日にデータ基盤を刷新します">
               <p>
-                On January 31, 2027, we will renew this app's data platform, including its database.
+                On December 31, 2026, we will renew this app's data platform, including its database.
                 After the renewal, data will be held by each user through a Notion integration.
                 Information currently stored in this app will be deleted on that date.
                 If you would like to export your data, please contact us via the Contact page.
               </p>
               <p>
-                2027年1月31日をもって、DB基盤を含め全体を改変する予定です。
+                2026年12月31日をもって、DB基盤を含め全体を改変する予定です。
                 改変後はNotion連携により、データは各ユーザーが持つ形になります。
                 現在このアプリに置いている情報は同日をもって消えますので、データの持ち出しなどお問い合わせはContactからご連絡ください。
               </p>
