@@ -70,6 +70,9 @@ export default function App() {
       <a href={linkWithContext("/app")} rel="home" onClick={scrollToTop}>
         Home
       </a>
+      <a href={linkWithContext("/app/mokumoku")} onClick={scrollToTop}>
+        Mokumoku
+      </a>
       <a href={linkWithContext("/app/pricing")} onClick={scrollToTop}>
         Pricing
       </a>
@@ -82,6 +85,7 @@ export default function App() {
       <s-link href={linkWithContext("/app")} rel="home">
         Home
       </s-link>
+      <s-link href={linkWithContext("/app/mokumoku")}>Mokumoku</s-link>
       <s-link href={linkWithContext("/app/pricing")}>Pricing</s-link>
       <s-link href={linkWithContext("/app/contact")}>Contact</s-link>
     </s-app-nav>
